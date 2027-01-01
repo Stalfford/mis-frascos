@@ -1,0 +1,16 @@
+{
+  "name": "Mis frascos",
+  "short_name": "Mis frascos",
+  "description": "Recetas de ensaladas en frasco, con agenda, lista de compras y voz.",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7ec",
+  "theme_color": "#17482f",
+  "icons": [
+    {"src": "icono-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icono-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
